@@ -20,7 +20,9 @@
 ## Semana 2 · Looker Studio / Data Studio (Dashboard interactivo)
 
 - **Dashboard «Riwi Asistencia» (Looker Studio — permiso de lectura para TL, credenciales del propietario):**  
-  *(En construcción en Looker Studio — se actualizará al publicar el informe)*
+  https://lookerstudio.google.com/reporting/e0079fa1-a232-4ded-8934-1895e76bc191
+  - Página 1: «Resumen Ejecutivo» (KPIs, tendencia, comparación por clan y día, filtros, gráfico propio, hallazgo y recomendación).
+  - Página 2: «Coders en seguimiento» (coders con 3 o más ausencias).
 
 ---
 
