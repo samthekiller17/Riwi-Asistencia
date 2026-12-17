@@ -1,0 +1,361 @@
+RegistroID,Fecha,SesionID,CoderID,Estado,HoraLlegada,MinutosTarde,Justificacion,Clan,DiaSemana,EsAsistencia
+R001,2026-11-02,S001,C001,Ausente,,0,,Turing,lunes,0
+R002,2026-11-02,S001,C002,Tarde,08:12,12,Retraso en Metro de Medellín,Turing,lunes,1
+R003,2026-11-02,S001,C003,Ausente,,0,,Turing,lunes,0
+R004,2026-11-02,S001,C004,Presente,07:58,0,,Turing,lunes,1
+R005,2026-11-02,S001,C005,Tarde,08:13,13,Retraso en Metro de Medellín,Turing,lunes,1
+R006,2026-11-02,S001,C006,Ausente,,0,,Turing,lunes,0
+R007,2026-11-02,S001,C007,Excusa,,0,Cita médica programada,Turing,lunes,0
+R008,2026-11-02,S001,C008,Ausente,,0,,Turing,lunes,0
+R009,2026-11-02,S001,C009,Tarde,08:17,17,Retraso en Metro de Medellín,Turing,lunes,1
+R010,2026-11-02,S001,C010,Ausente,,0,,Turing,lunes,0
+R011,2026-11-02,S001,C011,Ausente,,0,,Lovelace,lunes,0
+R012,2026-11-02,S001,C012,Presente,07:50,0,,Lovelace,lunes,1
+R013,2026-11-02,S001,C013,Presente,07:53,0,,Lovelace,lunes,1
+R014,2026-11-02,S001,C014,Ausente,,0,,Lovelace,lunes,0
+R015,2026-11-02,S001,C015,Presente,07:51,0,,Lovelace,lunes,1
+R016,2026-11-02,S001,C016,Excusa,,0,Calamidad doméstica,Lovelace,lunes,0
+R017,2026-11-02,S001,C017,Tarde,08:19,19,Congestión en transporte público,Lovelace,lunes,1
+R018,2026-11-02,S001,C018,Presente,07:50,0,,Lovelace,lunes,1
+R019,2026-11-02,S001,C019,Tarde,08:27,27,Congestión en transporte público,Lovelace,lunes,1
+R020,2026-11-02,S001,C020,Presente,07:59,0,,Lovelace,lunes,1
+R021,2026-11-02,S001,C021,Tarde,08:12,12,Lluvia fuerte en el desplazamiento,Berners,lunes,1
+R022,2026-11-02,S001,C022,Presente,07:57,0,,Berners,lunes,1
+R023,2026-11-02,S001,C023,Ausente,,0,,Berners,lunes,0
+R024,2026-11-02,S001,C024,Ausente,,0,,Berners,lunes,0
+R025,2026-11-02,S001,C025,Ausente,,0,,Berners,lunes,0
+R026,2026-11-02,S001,C026,Ausente,,0,,Berners,lunes,0
+R027,2026-11-02,S001,C027,Presente,07:56,0,,Berners,lunes,1
+R028,2026-11-02,S001,C028,Ausente,,0,,Berners,lunes,0
+R029,2026-11-02,S001,C029,Excusa,,0,Cita médica programada,Berners,lunes,0
+R030,2026-11-02,S001,C030,Presente,07:54,0,,Berners,lunes,1
+R031,2026-11-03,S002,C001,Presente,07:58,0,,Turing,martes,1
+R032,2026-11-03,S002,C002,Presente,07:59,0,,Turing,martes,1
+R033,2026-11-03,S002,C003,Presente,08:00,0,,Turing,martes,1
+R034,2026-11-03,S002,C004,Presente,07:51,0,,Turing,martes,1
+R035,2026-11-03,S002,C005,Ausente,,0,,Turing,martes,0
+R036,2026-11-03,S002,C006,Presente,07:59,0,,Turing,martes,1
+R037,2026-11-03,S002,C007,Ausente,,0,,Turing,martes,0
+R038,2026-11-03,S002,C008,Tarde,08:13,13,Congestión en transporte público,Turing,martes,1
+R039,2026-11-03,S002,C009,Presente,07:57,0,,Turing,martes,1
+R040,2026-11-03,S002,C010,Presente,07:54,0,,Turing,martes,1
+R041,2026-11-03,S002,C011,Presente,07:53,0,,Lovelace,martes,1
+R042,2026-11-03,S002,C012,Presente,07:51,0,,Lovelace,martes,1
+R043,2026-11-03,S002,C013,Presente,07:57,0,,Lovelace,martes,1
+R044,2026-11-03,S002,C014,Excusa,,0,Trámite universitario autorizado,Lovelace,martes,0
+R045,2026-11-03,S002,C015,Presente,07:57,0,,Lovelace,martes,1
+R046,2026-11-03,S002,C016,Presente,07:54,0,,Lovelace,martes,1
+R047,2026-11-03,S002,C017,Presente,07:57,0,,Lovelace,martes,1
+R048,2026-11-03,S002,C018,Tarde,08:38,38,Retraso en Metro de Medellín,Lovelace,martes,1
+R049,2026-11-03,S002,C019,Ausente,,0,,Lovelace,martes,0
+R050,2026-11-03,S002,C020,Ausente,,0,,Lovelace,martes,0
+R051,2026-11-03,S002,C021,Presente,07:56,0,,Berners,martes,1
+R052,2026-11-03,S002,C022,Presente,07:53,0,,Berners,martes,1
+R053,2026-11-03,S002,C023,Presente,07:57,0,,Berners,martes,1
+R054,2026-11-03,S002,C024,Ausente,,0,,Berners,martes,0
+R055,2026-11-03,S002,C025,Tarde,08:39,39,Retraso en Metro de Medellín,Berners,martes,1
+R056,2026-11-03,S002,C026,Ausente,,0,,Berners,martes,0
+R057,2026-11-03,S002,C027,Presente,07:53,0,,Berners,martes,1
+R058,2026-11-03,S002,C028,Ausente,,0,,Berners,martes,0
+R059,2026-11-03,S002,C029,Tarde,08:30,30,Retraso en Metro de Medellín,Berners,martes,1
+R060,2026-11-03,S002,C030,Presente,07:59,0,,Berners,martes,1
+R061,2026-11-04,S003,C001,Presente,13:56,0,,Turing,miércoles,1
+R062,2026-11-04,S003,C002,Presente,13:59,0,,Turing,miércoles,1
+R063,2026-11-04,S003,C003,Ausente,,0,,Turing,miércoles,0
+R064,2026-11-04,S003,C004,Presente,13:54,0,,Turing,miércoles,1
+R065,2026-11-04,S003,C005,Tarde,14:15,15,Lluvia fuerte en el desplazamiento,Turing,miércoles,1
+R066,2026-11-04,S003,C006,Presente,13:55,0,,Turing,miércoles,1
+R067,2026-11-04,S003,C007,Ausente,,0,,Turing,miércoles,0
+R068,2026-11-04,S003,C008,Presente,13:51,0,,Turing,miércoles,1
+R069,2026-11-04,S003,C009,Tarde,14:19,19,,Turing,miércoles,1
+R070,2026-11-04,S003,C010,Tarde,14:35,35,Retraso en Metro de Medellín,Turing,miércoles,1
+R071,2026-11-04,S003,C011,Presente,13:53,0,,Lovelace,miércoles,1
+R072,2026-11-04,S003,C012,Tarde,14:33,33,Lluvia fuerte en el desplazamiento,Lovelace,miércoles,1
+R073,2026-11-04,S003,C013,Presente,13:53,0,,Lovelace,miércoles,1
+R074,2026-11-04,S003,C014,Excusa,,0,Calamidad doméstica,Lovelace,miércoles,0
+R075,2026-11-04,S003,C015,Presente,13:52,0,,Lovelace,miércoles,1
+R076,2026-11-04,S003,C016,Presente,13:55,0,,Lovelace,miércoles,1
+R077,2026-11-04,S003,C017,Presente,13:59,0,,Lovelace,miércoles,1
+R078,2026-11-04,S003,C018,Presente,13:56,0,,Lovelace,miércoles,1
+R079,2026-11-04,S003,C019,Excusa,,0,Calamidad doméstica,Lovelace,miércoles,0
+R080,2026-11-04,S003,C020,Excusa,,0,Cita médica programada,Lovelace,miércoles,0
+R081,2026-11-04,S003,C021,Presente,13:52,0,,Berners,miércoles,1
+R082,2026-11-04,S003,C022,Tarde,14:27,27,Congestión en transporte público,Berners,miércoles,1
+R083,2026-11-04,S003,C023,Ausente,,0,,Berners,miércoles,0
+R084,2026-11-04,S003,C024,Presente,13:59,0,,Berners,miércoles,1
+R085,2026-11-04,S003,C025,Tarde,14:13,13,Retraso en Metro de Medellín,Berners,miércoles,1
+R086,2026-11-04,S003,C026,Ausente,,0,,Berners,miércoles,0
+R087,2026-11-04,S003,C027,Presente,13:52,0,,Berners,miércoles,1
+R088,2026-11-04,S003,C028,Presente,14:00,0,,Berners,miércoles,1
+R089,2026-11-04,S003,C029,Tarde,14:20,20,,Berners,miércoles,1
+R090,2026-11-04,S003,C030,Presente,13:56,0,,Berners,miércoles,1
+R091,2026-11-05,S004,C001,Presente,07:57,0,,Turing,jueves,1
+R092,2026-11-05,S004,C002,Tarde,08:23,23,,Turing,jueves,1
+R093,2026-11-05,S004,C003,Ausente,,0,,Turing,jueves,0
+R094,2026-11-05,S004,C004,Presente,07:50,0,,Turing,jueves,1
+R095,2026-11-05,S004,C005,Tarde,08:07,7,,Turing,jueves,1
+R096,2026-11-05,S004,C006,Presente,07:54,0,,Turing,jueves,1
+R097,2026-11-05,S004,C007,Presente,07:55,0,,Turing,jueves,1
+R098,2026-11-05,S004,C008,Presente,07:51,0,,Turing,jueves,1
+R099,2026-11-05,S004,C009,Tarde,08:21,21,Lluvia fuerte en el desplazamiento,Turing,jueves,1
+R100,2026-11-05,S004,C010,Presente,07:59,0,,Turing,jueves,1
+R101,2026-11-05,S004,C011,Ausente,,0,,Lovelace,jueves,0
+R102,2026-11-05,S004,C012,Presente,08:00,0,,Lovelace,jueves,1
+R103,2026-11-05,S004,C013,Tarde,08:31,31,Retraso en Metro de Medellín,Lovelace,jueves,1
+R104,2026-11-05,S004,C014,Ausente,,0,,Lovelace,jueves,0
+R105,2026-11-05,S004,C015,Presente,07:53,0,,Lovelace,jueves,1
+R106,2026-11-05,S004,C016,Presente,07:54,0,,Lovelace,jueves,1
+R107,2026-11-05,S004,C017,Presente,07:55,0,,Lovelace,jueves,1
+R108,2026-11-05,S004,C018,Presente,07:56,0,,Lovelace,jueves,1
+R109,2026-11-05,S004,C019,Presente,07:53,0,,Lovelace,jueves,1
+R110,2026-11-05,S004,C020,Presente,07:55,0,,Lovelace,jueves,1
+R111,2026-11-05,S004,C021,Presente,07:50,0,,Berners,jueves,1
+R112,2026-11-05,S004,C022,Presente,07:55,0,,Berners,jueves,1
+R113,2026-11-05,S004,C023,Presente,07:51,0,,Berners,jueves,1
+R114,2026-11-05,S004,C024,Ausente,,0,,Berners,jueves,0
+R115,2026-11-05,S004,C025,Presente,08:00,0,,Berners,jueves,1
+R116,2026-11-05,S004,C026,Presente,07:51,0,,Berners,jueves,1
+R117,2026-11-05,S004,C027,Tarde,08:31,31,Congestión en transporte público,Berners,jueves,1
+R118,2026-11-05,S004,C028,Ausente,,0,,Berners,jueves,0
+R119,2026-11-05,S004,C029,Ausente,,0,,Berners,jueves,0
+R120,2026-11-05,S004,C030,Tarde,08:37,37,Congestión en transporte público,Berners,jueves,1
+R121,2026-11-09,S005,C001,Presente,07:54,0,,Turing,lunes,1
+R122,2026-11-09,S005,C002,Tarde,08:11,11,,Turing,lunes,1
+R123,2026-11-09,S005,C003,Ausente,,0,,Turing,lunes,0
+R124,2026-11-09,S005,C004,Presente,07:55,0,,Turing,lunes,1
+R125,2026-11-09,S005,C005,Presente,07:57,0,,Turing,lunes,1
+R126,2026-11-09,S005,C006,Presente,08:00,0,,Turing,lunes,1
+R127,2026-11-09,S005,C007,Excusa,,0,Trámite universitario autorizado,Turing,lunes,0
+R128,2026-11-09,S005,C008,Presente,07:56,0,,Turing,lunes,1
+R129,2026-11-09,S005,C009,Presente,07:58,0,,Turing,lunes,1
+R130,2026-11-09,S005,C010,Presente,07:59,0,,Turing,lunes,1
+R131,2026-11-09,S005,C011,Presente,07:51,0,,Lovelace,lunes,1
+R132,2026-11-09,S005,C012,Presente,07:59,0,,Lovelace,lunes,1
+R133,2026-11-09,S005,C013,Presente,07:53,0,,Lovelace,lunes,1
+R134,2026-11-09,S005,C014,Tarde,08:15,15,Retraso en Metro de Medellín,Lovelace,lunes,1
+R135,2026-11-09,S005,C015,Presente,07:51,0,,Lovelace,lunes,1
+R136,2026-11-09,S005,C016,Presente,07:58,0,,Lovelace,lunes,1
+R137,2026-11-09,S005,C017,Presente,07:50,0,,Lovelace,lunes,1
+R138,2026-11-09,S005,C018,Tarde,08:32,32,Congestión en transporte público,Lovelace,lunes,1
+R139,2026-11-09,S005,C019,Presente,07:51,0,,Lovelace,lunes,1
+R140,2026-11-09,S005,C020,Presente,07:50,0,,Lovelace,lunes,1
+R141,2026-11-09,S005,C021,Presente,07:51,0,,Berners,lunes,1
+R142,2026-11-09,S005,C022,Ausente,,0,,Berners,lunes,0
+R143,2026-11-09,S005,C023,Ausente,,0,,Berners,lunes,0
+R144,2026-11-09,S005,C024,Presente,07:59,0,,Berners,lunes,1
+R145,2026-11-09,S005,C025,Presente,07:52,0,,Berners,lunes,1
+R146,2026-11-09,S005,C026,Presente,07:59,0,,Berners,lunes,1
+R147,2026-11-09,S005,C027,Presente,08:00,0,,Berners,lunes,1
+R148,2026-11-09,S005,C028,Tarde,08:21,21,Congestión en transporte público,Berners,lunes,1
+R149,2026-11-09,S005,C029,Presente,07:59,0,,Berners,lunes,1
+R150,2026-11-09,S005,C030,Presente,07:57,0,,Berners,lunes,1
+R151,2026-11-10,S006,C001,Tarde,14:34,34,Retraso en Metro de Medellín,Turing,martes,1
+R152,2026-11-10,S006,C002,Tarde,14:07,7,Retraso en Metro de Medellín,Turing,martes,1
+R153,2026-11-10,S006,C003,Ausente,,0,,Turing,martes,0
+R154,2026-11-10,S006,C004,Presente,13:50,0,,Turing,martes,1
+R155,2026-11-10,S006,C005,Presente,13:53,0,,Turing,martes,1
+R156,2026-11-10,S006,C006,Presente,13:50,0,,Turing,martes,1
+R157,2026-11-10,S006,C007,Tarde,14:36,36,,Turing,martes,1
+R158,2026-11-10,S006,C008,Presente,13:51,0,,Turing,martes,1
+R159,2026-11-10,S006,C009,Presente,13:53,0,,Turing,martes,1
+R160,2026-11-10,S006,C010,Presente,13:57,0,,Turing,martes,1
+R161,2026-11-10,S006,C011,Presente,13:54,0,,Lovelace,martes,1
+R162,2026-11-10,S006,C012,Presente,14:00,0,,Lovelace,martes,1
+R163,2026-11-10,S006,C013,Presente,13:57,0,,Lovelace,martes,1
+R164,2026-11-10,S006,C014,Presente,13:59,0,,Lovelace,martes,1
+R165,2026-11-10,S006,C015,Presente,13:55,0,,Lovelace,martes,1
+R166,2026-11-10,S006,C016,Presente,13:59,0,,Lovelace,martes,1
+R167,2026-11-10,S006,C017,Presente,13:58,0,,Lovelace,martes,1
+R168,2026-11-10,S006,C018,Presente,13:55,0,,Lovelace,martes,1
+R169,2026-11-10,S006,C019,Presente,13:57,0,,Lovelace,martes,1
+R170,2026-11-10,S006,C020,Presente,14:00,0,,Lovelace,martes,1
+R171,2026-11-10,S006,C021,Tarde,14:27,27,Congestión en transporte público,Berners,martes,1
+R172,2026-11-10,S006,C022,Tarde,14:29,29,,Berners,martes,1
+R173,2026-11-10,S006,C023,Presente,13:57,0,,Berners,martes,1
+R174,2026-11-10,S006,C024,Presente,13:57,0,,Berners,martes,1
+R175,2026-11-10,S006,C025,Presente,13:55,0,,Berners,martes,1
+R176,2026-11-10,S006,C026,Presente,13:54,0,,Berners,martes,1
+R177,2026-11-10,S006,C027,Presente,13:53,0,,Berners,martes,1
+R178,2026-11-10,S006,C028,Presente,13:51,0,,Berners,martes,1
+R179,2026-11-10,S006,C029,Presente,13:50,0,,Berners,martes,1
+R180,2026-11-10,S006,C030,Presente,13:53,0,,Berners,martes,1
+R181,2026-11-11,S007,C001,Presente,07:54,0,,Turing,miércoles,1
+R182,2026-11-11,S007,C002,Presente,07:58,0,,Turing,miércoles,1
+R183,2026-11-11,S007,C003,Excusa,,0,Cita médica programada,Turing,miércoles,0
+R184,2026-11-11,S007,C004,Ausente,,0,,Turing,miércoles,0
+R185,2026-11-11,S007,C005,Ausente,,0,,Turing,miércoles,0
+R186,2026-11-11,S007,C006,Presente,07:52,0,,Turing,miércoles,1
+R187,2026-11-11,S007,C007,Tarde,08:13,13,Congestión en transporte público,Turing,miércoles,1
+R188,2026-11-11,S007,C008,Ausente,,0,,Turing,miércoles,0
+R189,2026-11-11,S007,C009,Presente,07:52,0,,Turing,miércoles,1
+R190,2026-11-11,S007,C010,Presente,07:57,0,,Turing,miércoles,1
+R191,2026-11-11,S007,C011,Presente,07:50,0,,Lovelace,miércoles,1
+R192,2026-11-11,S007,C012,Presente,07:56,0,,Lovelace,miércoles,1
+R193,2026-11-11,S007,C013,Presente,07:58,0,,Lovelace,miércoles,1
+R194,2026-11-11,S007,C014,Presente,07:51,0,,Lovelace,miércoles,1
+R195,2026-11-11,S007,C015,Presente,07:59,0,,Lovelace,miércoles,1
+R196,2026-11-11,S007,C016,Presente,07:54,0,,Lovelace,miércoles,1
+R197,2026-11-11,S007,C017,Ausente,,0,,Lovelace,miércoles,0
+R198,2026-11-11,S007,C018,Presente,07:53,0,,Lovelace,miércoles,1
+R199,2026-11-11,S007,C019,Presente,07:52,0,,Lovelace,miércoles,1
+R200,2026-11-11,S007,C020,Presente,07:53,0,,Lovelace,miércoles,1
+R201,2026-11-11,S007,C021,Presente,07:52,0,,Berners,miércoles,1
+R202,2026-11-11,S007,C022,Presente,07:51,0,,Berners,miércoles,1
+R203,2026-11-11,S007,C023,Tarde,08:05,5,Retraso en Metro de Medellín,Berners,miércoles,1
+R204,2026-11-11,S007,C024,Presente,07:58,0,,Berners,miércoles,1
+R205,2026-11-11,S007,C025,Ausente,,0,,Berners,miércoles,0
+R206,2026-11-11,S007,C026,Presente,07:56,0,,Berners,miércoles,1
+R207,2026-11-11,S007,C027,Presente,07:53,0,,Berners,miércoles,1
+R208,2026-11-11,S007,C028,Presente,08:00,0,,Berners,miércoles,1
+R209,2026-11-11,S007,C029,Presente,07:56,0,,Berners,miércoles,1
+R210,2026-11-11,S007,C030,Presente,07:50,0,,Berners,miércoles,1
+R211,2026-11-12,S008,C001,Presente,13:58,0,,Turing,jueves,1
+R212,2026-11-12,S008,C002,Presente,13:51,0,,Turing,jueves,1
+R213,2026-11-12,S008,C003,Presente,13:54,0,,Turing,jueves,1
+R214,2026-11-12,S008,C004,Presente,13:56,0,,Turing,jueves,1
+R215,2026-11-12,S008,C005,Tarde,14:37,37,Lluvia fuerte en el desplazamiento,Turing,jueves,1
+R216,2026-11-12,S008,C006,Presente,13:57,0,,Turing,jueves,1
+R217,2026-11-12,S008,C007,Ausente,,0,,Turing,jueves,0
+R218,2026-11-12,S008,C008,Presente,13:59,0,,Turing,jueves,1
+R219,2026-11-12,S008,C009,Presente,13:53,0,,Turing,jueves,1
+R220,2026-11-12,S008,C010,Tarde,14:13,13,Lluvia fuerte en el desplazamiento,Turing,jueves,1
+R221,2026-11-12,S008,C011,Tarde,14:31,31,,Lovelace,jueves,1
+R222,2026-11-12,S008,C012,Presente,13:51,0,,Lovelace,jueves,1
+R223,2026-11-12,S008,C013,Presente,13:52,0,,Lovelace,jueves,1
+R224,2026-11-12,S008,C014,Presente,13:57,0,,Lovelace,jueves,1
+R225,2026-11-12,S008,C015,Presente,13:53,0,,Lovelace,jueves,1
+R226,2026-11-12,S008,C016,Presente,13:53,0,,Lovelace,jueves,1
+R227,2026-11-12,S008,C017,Presente,13:59,0,,Lovelace,jueves,1
+R228,2026-11-12,S008,C018,Presente,13:53,0,,Lovelace,jueves,1
+R229,2026-11-12,S008,C019,Presente,13:59,0,,Lovelace,jueves,1
+R230,2026-11-12,S008,C020,Presente,13:50,0,,Lovelace,jueves,1
+R231,2026-11-12,S008,C021,Excusa,,0,Trámite universitario autorizado,Berners,jueves,0
+R232,2026-11-12,S008,C022,Tarde,14:05,5,Congestión en transporte público,Berners,jueves,1
+R233,2026-11-12,S008,C023,Presente,13:52,0,,Berners,jueves,1
+R234,2026-11-12,S008,C024,Presente,13:51,0,,Berners,jueves,1
+R235,2026-11-12,S008,C025,Presente,13:57,0,,Berners,jueves,1
+R236,2026-11-12,S008,C026,Tarde,14:05,5,Lluvia fuerte en el desplazamiento,Berners,jueves,1
+R237,2026-11-12,S008,C027,Tarde,14:14,14,,Berners,jueves,1
+R238,2026-11-12,S008,C028,Presente,13:52,0,,Berners,jueves,1
+R239,2026-11-12,S008,C029,Presente,13:50,0,,Berners,jueves,1
+R240,2026-11-12,S008,C030,Presente,14:00,0,,Berners,jueves,1
+R241,2026-11-16,S009,C001,Tarde,08:08,8,,Turing,lunes,1
+R242,2026-11-16,S009,C002,Presente,07:59,0,,Turing,lunes,1
+R243,2026-11-16,S009,C003,Presente,07:58,0,,Turing,lunes,1
+R244,2026-11-16,S009,C004,Presente,07:53,0,,Turing,lunes,1
+R245,2026-11-16,S009,C005,Presente,07:57,0,,Turing,lunes,1
+R246,2026-11-16,S009,C006,Excusa,,0,Incapacidad médica,Turing,lunes,0
+R247,2026-11-16,S009,C007,Ausente,,0,,Turing,lunes,0
+R248,2026-11-16,S009,C008,Tarde,08:24,24,Retraso en Metro de Medellín,Turing,lunes,1
+R249,2026-11-16,S009,C009,Excusa,,0,Trámite universitario autorizado,Turing,lunes,0
+R250,2026-11-16,S009,C010,Ausente,,0,,Turing,lunes,0
+R251,2026-11-16,S009,C011,Tarde,08:24,24,Congestión en transporte público,Lovelace,lunes,1
+R252,2026-11-16,S009,C012,Presente,07:52,0,,Lovelace,lunes,1
+R253,2026-11-16,S009,C013,Presente,08:00,0,,Lovelace,lunes,1
+R254,2026-11-16,S009,C014,Tarde,08:12,12,Congestión en transporte público,Lovelace,lunes,1
+R255,2026-11-16,S009,C015,Presente,08:00,0,,Lovelace,lunes,1
+R256,2026-11-16,S009,C016,Ausente,,0,,Lovelace,lunes,0
+R257,2026-11-16,S009,C017,Tarde,08:06,6,Congestión en transporte público,Lovelace,lunes,1
+R258,2026-11-16,S009,C018,Presente,07:55,0,,Lovelace,lunes,1
+R259,2026-11-16,S009,C019,Presente,07:53,0,,Lovelace,lunes,1
+R260,2026-11-16,S009,C020,Presente,07:59,0,,Lovelace,lunes,1
+R261,2026-11-16,S009,C021,Tarde,08:35,35,,Berners,lunes,1
+R262,2026-11-16,S009,C022,Ausente,,0,,Berners,lunes,0
+R263,2026-11-16,S009,C023,Presente,07:56,0,,Berners,lunes,1
+R264,2026-11-16,S009,C024,Ausente,,0,,Berners,lunes,0
+R265,2026-11-16,S009,C025,Tarde,08:24,24,Congestión en transporte público,Berners,lunes,1
+R266,2026-11-16,S009,C026,Excusa,,0,Incapacidad médica,Berners,lunes,0
+R267,2026-11-16,S009,C027,Presente,07:56,0,,Berners,lunes,1
+R268,2026-11-16,S009,C028,Presente,07:54,0,,Berners,lunes,1
+R269,2026-11-16,S009,C029,Presente,07:53,0,,Berners,lunes,1
+R270,2026-11-16,S009,C030,Tarde,08:23,23,Lluvia fuerte en el desplazamiento,Berners,lunes,1
+R271,2026-11-17,S010,C001,Presente,08:00,0,,Turing,martes,1
+R272,2026-11-17,S010,C002,Presente,08:00,0,,Turing,martes,1
+R273,2026-11-17,S010,C003,Presente,07:50,0,,Turing,martes,1
+R274,2026-11-17,S010,C004,Presente,07:55,0,,Turing,martes,1
+R275,2026-11-17,S010,C005,Presente,07:51,0,,Turing,martes,1
+R276,2026-11-17,S010,C006,Presente,07:54,0,,Turing,martes,1
+R277,2026-11-17,S010,C007,Ausente,,0,,Turing,martes,0
+R278,2026-11-17,S010,C008,Ausente,,0,,Turing,martes,0
+R279,2026-11-17,S010,C009,Ausente,,0,,Turing,martes,0
+R280,2026-11-17,S010,C010,Presente,07:59,0,,Turing,martes,1
+R281,2026-11-17,S010,C011,Presente,07:53,0,,Lovelace,martes,1
+R282,2026-11-17,S010,C012,Tarde,08:14,14,,Lovelace,martes,1
+R283,2026-11-17,S010,C013,Presente,07:55,0,,Lovelace,martes,1
+R284,2026-11-17,S010,C014,Excusa,,0,Trámite universitario autorizado,Lovelace,martes,0
+R285,2026-11-17,S010,C015,Presente,07:58,0,,Lovelace,martes,1
+R286,2026-11-17,S010,C016,Presente,07:59,0,,Lovelace,martes,1
+R287,2026-11-17,S010,C017,Presente,07:53,0,,Lovelace,martes,1
+R288,2026-11-17,S010,C018,Presente,08:00,0,,Lovelace,martes,1
+R289,2026-11-17,S010,C019,Presente,07:58,0,,Lovelace,martes,1
+R290,2026-11-17,S010,C020,Presente,07:57,0,,Lovelace,martes,1
+R291,2026-11-17,S010,C021,Presente,07:54,0,,Berners,martes,1
+R292,2026-11-17,S010,C022,Presente,07:56,0,,Berners,martes,1
+R293,2026-11-17,S010,C023,Presente,07:57,0,,Berners,martes,1
+R294,2026-11-17,S010,C024,Tarde,08:14,14,Congestión en transporte público,Berners,martes,1
+R295,2026-11-17,S010,C025,Presente,07:55,0,,Berners,martes,1
+R296,2026-11-17,S010,C026,Presente,08:00,0,,Berners,martes,1
+R297,2026-11-17,S010,C027,Presente,07:52,0,,Berners,martes,1
+R298,2026-11-17,S010,C028,Presente,07:53,0,,Berners,martes,1
+R299,2026-11-17,S010,C029,Ausente,,0,,Berners,martes,0
+R300,2026-11-17,S010,C030,Presente,07:58,0,,Berners,martes,1
+R301,2026-11-18,S011,C001,Presente,13:57,0,,Turing,miércoles,1
+R302,2026-11-18,S011,C002,Presente,13:59,0,,Turing,miércoles,1
+R303,2026-11-18,S011,C003,Presente,13:53,0,,Turing,miércoles,1
+R304,2026-11-18,S011,C004,Presente,13:56,0,,Turing,miércoles,1
+R305,2026-11-18,S011,C005,Tarde,14:37,37,Congestión en transporte público,Turing,miércoles,1
+R306,2026-11-18,S011,C006,Presente,13:51,0,,Turing,miércoles,1
+R307,2026-11-18,S011,C007,Ausente,,0,,Turing,miércoles,0
+R308,2026-11-18,S011,C008,Presente,14:00,0,,Turing,miércoles,1
+R309,2026-11-18,S011,C009,Tarde,14:20,20,Retraso en Metro de Medellín,Turing,miércoles,1
+R310,2026-11-18,S011,C010,Tarde,14:19,19,,Turing,miércoles,1
+R311,2026-11-18,S011,C011,Tarde,14:19,19,Lluvia fuerte en el desplazamiento,Lovelace,miércoles,1
+R312,2026-11-18,S011,C012,Presente,13:57,0,,Lovelace,miércoles,1
+R313,2026-11-18,S011,C013,Presente,13:51,0,,Lovelace,miércoles,1
+R314,2026-11-18,S011,C014,Excusa,,0,Incapacidad médica,Lovelace,miércoles,0
+R315,2026-11-18,S011,C015,Presente,13:55,0,,Lovelace,miércoles,1
+R316,2026-11-18,S011,C016,Presente,13:56,0,,Lovelace,miércoles,1
+R317,2026-11-18,S011,C017,Ausente,,0,,Lovelace,miércoles,0
+R318,2026-11-18,S011,C018,Presente,13:58,0,,Lovelace,miércoles,1
+R319,2026-11-18,S011,C019,Presente,13:59,0,,Lovelace,miércoles,1
+R320,2026-11-18,S011,C020,Presente,13:59,0,,Lovelace,miércoles,1
+R321,2026-11-18,S011,C021,Tarde,14:40,40,Lluvia fuerte en el desplazamiento,Berners,miércoles,1
+R322,2026-11-18,S011,C022,Presente,13:53,0,,Berners,miércoles,1
+R323,2026-11-18,S011,C023,Presente,13:54,0,,Berners,miércoles,1
+R324,2026-11-18,S011,C024,Presente,13:50,0,,Berners,miércoles,1
+R325,2026-11-18,S011,C025,Presente,13:51,0,,Berners,miércoles,1
+R326,2026-11-18,S011,C026,Presente,13:55,0,,Berners,miércoles,1
+R327,2026-11-18,S011,C027,Presente,13:57,0,,Berners,miércoles,1
+R328,2026-11-18,S011,C028,Presente,13:52,0,,Berners,miércoles,1
+R329,2026-11-18,S011,C029,Ausente,,0,,Berners,miércoles,0
+R330,2026-11-18,S011,C030,Presente,14:00,0,,Berners,miércoles,1
+R331,2026-11-19,S012,C001,Tarde,08:22,22,,Turing,jueves,1
+R332,2026-11-19,S012,C002,Presente,07:51,0,,Turing,jueves,1
+R333,2026-11-19,S012,C003,Ausente,,0,,Turing,jueves,0
+R334,2026-11-19,S012,C004,Presente,07:56,0,,Turing,jueves,1
+R335,2026-11-19,S012,C005,Presente,07:50,0,,Turing,jueves,1
+R336,2026-11-19,S012,C006,Ausente,,0,,Turing,jueves,0
+R337,2026-11-19,S012,C007,Tarde,08:39,39,Retraso en Metro de Medellín,Turing,jueves,1
+R338,2026-11-19,S012,C008,Presente,07:50,0,,Turing,jueves,1
+R339,2026-11-19,S012,C009,Presente,07:50,0,,Turing,jueves,1
+R340,2026-11-19,S012,C010,Presente,07:52,0,,Turing,jueves,1
+R341,2026-11-19,S012,C011,Presente,07:54,0,,Lovelace,jueves,1
+R342,2026-11-19,S012,C012,Tarde,08:23,23,Lluvia fuerte en el desplazamiento,Lovelace,jueves,1
+R343,2026-11-19,S012,C013,Presente,08:00,0,,Lovelace,jueves,1
+R344,2026-11-19,S012,C014,Presente,07:53,0,,Lovelace,jueves,1
+R345,2026-11-19,S012,C015,Excusa,,0,Incapacidad médica,Lovelace,jueves,0
+R346,2026-11-19,S012,C016,Presente,07:50,0,,Lovelace,jueves,1
+R347,2026-11-19,S012,C017,Presente,07:55,0,,Lovelace,jueves,1
+R348,2026-11-19,S012,C018,Presente,07:57,0,,Lovelace,jueves,1
+R349,2026-11-19,S012,C019,Presente,07:54,0,,Lovelace,jueves,1
+R350,2026-11-19,S012,C020,Presente,07:51,0,,Lovelace,jueves,1
+R351,2026-11-19,S012,C021,Presente,07:53,0,,Berners,jueves,1
+R352,2026-11-19,S012,C022,Ausente,,0,,Berners,jueves,0
+R353,2026-11-19,S012,C023,Tarde,08:29,29,Lluvia fuerte en el desplazamiento,Berners,jueves,1
+R354,2026-11-19,S012,C024,Presente,08:00,0,,Berners,jueves,1
+R355,2026-11-19,S012,C025,Presente,07:51,0,,Berners,jueves,1
+R356,2026-11-19,S012,C026,Presente,07:57,0,,Berners,jueves,1
+R357,2026-11-19,S012,C027,Presente,07:58,0,,Berners,jueves,1
+R358,2026-11-19,S012,C028,Presente,07:57,0,,Berners,jueves,1
+R359,2026-11-19,S012,C029,Tarde,08:23,23,Retraso en Metro de Medellín,Berners,jueves,1
+R360,2026-11-19,S012,C030,Presente,07:56,0,,Berners,jueves,1

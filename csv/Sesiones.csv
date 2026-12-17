@@ -1,0 +1,13 @@
+SesionID,Fecha,Jornada,HoraInicio,Tipo
+S001,2026-11-02,Mañana,08:00,Clase práctica
+S002,2026-11-03,Mañana,08:00,Taller guiado
+S003,2026-11-04,Tarde,14:00,Proyecto
+S004,2026-11-05,Mañana,08:00,Revisión
+S005,2026-11-09,Mañana,08:00,Clase práctica
+S006,2026-11-10,Tarde,14:00,Taller guiado
+S007,2026-11-11,Mañana,08:00,Proyecto
+S008,2026-11-12,Tarde,14:00,Revisión
+S009,2026-11-16,Mañana,08:00,Clase práctica
+S010,2026-11-17,Mañana,08:00,Taller guiado
+S011,2026-11-18,Tarde,14:00,Proyecto
+S012,2026-11-19,Mañana,08:00,Revisión
