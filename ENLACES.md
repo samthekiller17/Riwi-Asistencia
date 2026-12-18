@@ -8,7 +8,7 @@
 
 ## Semana 1 · Google Sheets (Base de datos, captura e indicadores)
 
-- **Hoja de cálculo (Google Sheets — permiso de lectura para TL):**  
+- **Hoja de cálculo (Google Sheets — acceso público de lectura para TL):**  
   https://docs.google.com/spreadsheets/d/1MVjrxgnWzjJPr178N1IJvXk8UQjys87K9KM59T2gA1w/edit?usp=sharing
 - **Carpeta en Google Drive:**  
   https://drive.google.com/drive/folders/1hHsPIUPdp5X51QlxfFOl4aucA3WX3rL9
@@ -19,15 +19,17 @@
 
 ## Semana 2 · Looker Studio / Data Studio (Dashboard interactivo)
 
-- **Dashboard «Riwi Asistencia» (Looker Studio — permiso de lectura para TL, credenciales del propietario):**  
-  https://lookerstudio.google.com/reporting/e0079fa1-a232-4ded-8934-1895e76bc191
-  - Página 1: «Resumen Ejecutivo» (KPIs, tendencia, comparación por clan y día, filtros, gráfico propio, hallazgo y recomendación).
-  - Página 2: «Coders en seguimiento» (coders con 3 o más ausencias).
+- **Dashboard «Riwi Asistencia» (Looker Studio — acceso público de lectura para TL, credenciales del propietario):**  
+  https://lookerstudio.google.com/reporting/e0079fa1-a232-4ded-8934-1895e76bc191/page/rhkFG
+  - **Página 1 — «Resumen Ejecutivo»:** 4 controles de filtro (Periodo, Clan, Jornada, Ruta), 4 tarjetas KPI (`% Asistencia: 80,56%`, `% Puntualidad: 63,89%`, `Prom. Minutos Retraso: 22,03`, `Total Ausencias: 54`), serie temporal semanal, barras por Clan y Día, gráfico propio por Jornada, tabla con mapa de calor (30 coders) y cuadro de **Hallazgo y Recomendación**.
+  - **Página 2 — «Coders en seguimiento»:** Tabla con mapa de calor filtrada a `Ausencias >= 3` (exactamente los **9 coders** en alerta temprana: `C003`, `C007`, `C024`, `C008`, `C022`, `C023`, `C026`, `C028`, `C029`) + gráfico de barras *Total de ausencias por Clan*.
+- **Respaldo PDF exportado incluido en el repositorio / ZIP:**  
+  `Riwi_Asistencia_Dashboard_LookerStudio.pdf`
 
 ---
 
 ## Notas de acceso
 
-- Todos los enlaces están configurados con **acceso de lectura (Lector)** para el Team Leader (TL).
+- Todos los enlaces (Google Sheets, Google Forms y Looker Studio) están configurados con **acceso público de lectura (Lector)** para que el Team Leader (TL) pueda revisarlos directamente sin solicitar permisos.
 - La hoja `Catalogos` está protegida contra edición accidental y la configuración regional está fijada en **Colombia**.
-- En Looker Studio, la fuente de datos se configura con **Credenciales del propietario** para que cualquier lector pueda visualizar los gráficos sin requerir permisos adicionales sobre la hoja base.
+- En Looker Studio, la fuente de datos usa **Credenciales del propietario** y las tablas combinadas (`Asistencias + Coders`) permiten filtrar por `Clan`, `Jornada` y `Ruta` con filtro cruzado activo.
